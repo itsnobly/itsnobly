@@ -26,7 +26,8 @@
 
 ### 🗣️ About Me
 
-* 🎓 Learning frontend development on a course (3+ months). Focus: JavaScript fundamentals.
+* 🎓 Studied frontend development through specialized courses and trained in Web Development at Vocational Lyceum No. 98,
+* focusing primarily on JavaScript fundamentals.
 * 🚀 Currently practicing: async JavaScript (Promise, async/await, fetch), destructuring, regular expressions, recursion.
 * 🔜 Next: React and TypeScript.
 * 🤖 I use AI assistants while learning and many of my early projects were built with their help. I am now working on writing and explaining code on my own.
@@ -63,7 +64,8 @@
 
 ### 🗣️ Обо мне
 
-* 🎓 Изучаю фронтенд на курсах (3+ месяца). Основной фокус: JavaScript.
+* 🎓 Изучал фронтенд-разработку на курсах и проходил обучение в Профессиональном лицее № 98 по специальности «Веб-разработка» (Web Development).
+*  Основной фокус — основы JavaScript.
 * 🚀 Сейчас практикую: асинхронный JavaScript (Promise, async/await, fetch), деструктуризацию, регулярные выражения, рекурсию.
 * 🔜 Дальше: React и TypeScript.
 * 🤖 Во время учёбы пользуюсь ИИ-ассистентами, и многие ранние проекты сделаны с их помощью. Сейчас учусь писать и объяснять код самостоятельно.
