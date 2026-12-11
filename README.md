@@ -43,7 +43,7 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| [**EldenRing site**] · [Demo](https://elden-omega.vercel.app/) | Fan-made Elden Ring website with video and interactive elements | JavaScript, Vite, Handlebars, JSON 
+| **EldenRing site** · [Demo](https://elden-omega.vercel.app/) | Fan-made Elden Ring website with video and interactive elements | JavaScript, Vite, Handlebars, JSON 
 | [**Rick and Morty React**](https://github.com/itsnobly/Rick-and-Morty.React) | Character catalog using the public Rick and Morty API | React, REST API |
 | [**random-joke-generator**](https://github.com/itsnobly/random-joke-generator) · [Demo](https://itsnobly.github.io/random-joke-generator/) | Random joke generator using an external API | HTML, CSS, JavaScript |
 | [**CryptoApp**](https://github.com/itsnobly/CryptoApp) · [Demo](https://crypto-app-two-plum.vercel.app/) | Portfolio tracker: add assets manually, see live prices from CoinGecko, profit/loss and charts. No wallet integration or login | React, Vite, Ant Design, Context API, CoinGecko API |
